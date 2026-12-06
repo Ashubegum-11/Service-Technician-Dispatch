@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Work_Duration_Hours__c</fullName>
+    <description>Elapsed hours from Arrival Time to Completion Time; returns zero if either time is blank.</description>
+    <externalId>false</externalId>
+    <formula>IF( AND( NOT( ISBLANK( Arrival_Time__c ) ) , NOT( ISBLANK( Completion_Time__c ) ) ) , ( Completion_Time__c  -  Arrival_Time__c ) * 24, 0)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <inlineHelpText>Calculated from the arrival and completion date-times. A blank value returns zero.</inlineHelpText>
+    <label>Work Duration (Hours)</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <trackTrending>false</trackTrending>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

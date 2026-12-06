@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PathAssistant xmlns="http://soap.sforce.com/2006/04/metadata">
+    <active>true</active>
+    <entityName>Service_Request__c</entityName>
+    <fieldName>Request_Status__c</fieldName>
+    <masterLabel>Commercial Service Path</masterLabel>
+    <pathAssistantSteps>
+        <fieldNames>Customer__c</fieldNames>
+        <fieldNames>Service_Category__c</fieldNames>
+        <fieldNames>Priority__c</fieldNames>
+        <fieldNames>Preferred_Service_Date__c</fieldNames>
+        <info>&lt;p&gt;Verify the commercial customer details, review the service requirements and priority, confirm the service date, and ensure the problem description is complete before assigning a technician&lt;/p&gt;</info>
+        <picklistValueName>New</picklistValueName>
+    </pathAssistantSteps>
+    <recordTypeName>Commercial_Service</recordTypeName>
+</PathAssistant>

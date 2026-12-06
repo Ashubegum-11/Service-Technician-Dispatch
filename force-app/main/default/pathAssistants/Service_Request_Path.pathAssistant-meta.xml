@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PathAssistant xmlns="http://soap.sforce.com/2006/04/metadata">
+    <active>true</active>
+    <entityName>Service_Request__c</entityName>
+    <fieldName>Request_Status__c</fieldName>
+    <masterLabel>Service Request Path</masterLabel>
+    <pathAssistantSteps>
+        <fieldNames>Customer__c</fieldNames>
+        <fieldNames>Service_Category__c</fieldNames>
+        <fieldNames>Priority__c</fieldNames>
+        <fieldNames>Preferred_Service_Date__c</fieldNames>
+        <info>&lt;p&gt;Verify customer details, review the service category and priority, confirm the preferred service date, and ensure the problem description is clear before proceeding.&lt;/p&gt;</info>
+        <picklistValueName>New</picklistValueName>
+    </pathAssistantSteps>
+    <recordTypeName>Residential_Service</recordTypeName>
+</PathAssistant>

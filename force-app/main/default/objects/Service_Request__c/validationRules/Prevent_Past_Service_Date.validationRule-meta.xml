@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Prevent_Past_Service_Date</fullName>
+    <active>true</active>
+    <description>Prevents creating a service request with a past preferred date or changing that date to the past; unrelated updates to existing requests remain allowed.</description>
+    <errorConditionFormula>AND(
+        NOT($Permission.Bypass_Validation),
+        NOT(ISBLANK(Preferred_Service_Date__c)),
+        Preferred_Service_Date__c &lt; TODAY(),
+        OR(ISNEW(), ISCHANGED(Preferred_Service_Date__c))
+    )</errorConditionFormula>
+    <errorDisplayField>Preferred_Service_Date__c</errorDisplayField>
+    <errorMessage>Preferred Service Date cannot be in the past</errorMessage>
+</ValidationRule>

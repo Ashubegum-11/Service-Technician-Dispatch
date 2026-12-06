@@ -1,0 +1,35 @@
+.dashboard-content {
+    min-height: 4rem;
+}
+
+.loading-container {
+    position: relative;
+    min-height: 4rem;
+}
+
+.filters {
+    row-gap: 0.75rem;
+}
+
+.desktop-table {
+    display: block;
+}
+
+.mobile-list {
+    display: none;
+}
+
+@media screen and (max-width: 480px) {
+    .desktop-table {
+        display: none;
+    }
+
+    .mobile-list {
+        display: block;
+    }
+
+    .technician-card .slds-item_label,
+    .technician-card .slds-item_detail {
+        flex-basis: 100%;
+    }
+}

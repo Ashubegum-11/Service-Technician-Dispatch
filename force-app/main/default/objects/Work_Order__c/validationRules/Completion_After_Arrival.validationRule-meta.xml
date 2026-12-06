@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Completion_After_Arrival</fullName>
+    <active>true</active>
+    <description>Ensures work order completion time is later than arrival time</description>
+    <errorConditionFormula>AND( NOT($Permission.Bypass_Validation), NOT( ISBLANK( Arrival_Time__c ) ) , NOT( ISBLANK( Completion_Time__c ) ) , Completion_Time__c  &lt;=  Arrival_Time__c )</errorConditionFormula>
+    <errorDisplayField>Completion_Time__c</errorDisplayField>
+    <errorMessage>Completion Time must be later than Arrival Time</errorMessage>
+</ValidationRule>

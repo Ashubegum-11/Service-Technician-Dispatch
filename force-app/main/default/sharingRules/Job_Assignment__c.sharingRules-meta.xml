@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SharingRules xmlns="http://soap.sforce.com/2006/04/metadata">
+    <sharingOwnerRules>
+        <fullName>Job_Assignment_Sharing_with_Exact_Dispatcher</fullName>
+        <accessLevel>Edit</accessLevel>
+        <description>Shares Service Manager-owned job assignments with the exact Dispatcher role only.</description>
+        <label>Job Assignment Sharing with Exact Dispatcher</label>
+        <sharedTo>
+            <role>Dispatcher</role>
+        </sharedTo>
+        <sharedFrom>
+            <roleAndSubordinatesInternal>Service_Manager</roleAndSubordinatesInternal>
+        </sharedFrom>
+    </sharingOwnerRules>
+</SharingRules>

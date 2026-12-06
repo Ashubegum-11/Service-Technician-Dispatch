@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Problem_Description__c</fullName>
+    <description>Long-form description of the issue reported in the service request.</description>
+    <inlineHelpText>Describe the problem reported by the customer.</inlineHelpText>
+    <label>Problem Description</label>
+    <length>131072</length>
+    <trackTrending>false</trackTrending>
+    <type>LongTextArea</type>
+    <visibleLines>10</visibleLines>
+</CustomField>

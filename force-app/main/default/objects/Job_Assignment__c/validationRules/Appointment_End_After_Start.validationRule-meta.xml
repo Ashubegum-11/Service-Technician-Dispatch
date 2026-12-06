@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Appointment_End_After_Start</fullName>
+    <active>true</active>
+    <description>Ensures the appointment end time is later than the appointment start time</description>
+    <errorConditionFormula>AND( NOT($Permission.Bypass_Validation), NOT( ISBLANK( Appointment_Start__c )) , 
+     NOT( ISBLANK( Appointment_End__c ) ) ,
+       Appointment_End__c  &lt;= Appointment_Start__c 
+)</errorConditionFormula>
+    <errorDisplayField>Appointment_End__c</errorDisplayField>
+    <errorMessage>Appointment End must be later than Appointment Start</errorMessage>
+</ValidationRule>

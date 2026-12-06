@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Work_Order__c</fullName>
+    <description>Master-detail makes the expense a child of its work order because the expense is recorded as part of that service job. Deleting the work order cascades to its expenses.</description>
+    <inlineHelpText>Select the work order that incurred this expense.</inlineHelpText>
+    <label>Work Order</label>
+    <referenceTo>Work_Order__c</referenceTo>
+    <relationshipLabel>Service Expenses</relationshipLabel>
+    <relationshipName>Service_Expenses</relationshipName>
+    <relationshipOrder>0</relationshipOrder>
+    <reparentableMasterDetail>false</reparentableMasterDetail>
+    <trackTrending>false</trackTrending>
+    <type>MasterDetail</type>
+    <writeRequiresMasterRead>true</writeRequiresMasterRead>
+</CustomField>

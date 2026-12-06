@@ -1,0 +1,11 @@
+#Mapping values
+#Sat Dec 05 09:51:07 IST 2026
+City__c=City__c
+Customer_Email__c=Customer_Email__c
+Customer_Type__c=Customer_Type__c
+Demo_Source_Customer_ID__c=Demo_Source_Customer_ID__c
+Name=Name
+Phone_Number__c=Phone_Number__c
+Postal_Code__c=Postal_Code__c
+State__c=State__c
+Street_Address__c=Street_Address__c

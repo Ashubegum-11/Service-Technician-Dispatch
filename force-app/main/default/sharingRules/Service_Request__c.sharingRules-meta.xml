@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SharingRules xmlns="http://soap.sforce.com/2006/04/metadata">
+    <sharingCriteriaRules>
+        <fullName>New_Service_Requests_to_Exact_Dispatcher</fullName>
+        <accessLevel>Edit</accessLevel>
+        <description>Shares New service requests with the exact Dispatcher role only.</description>
+        <label>New Service Requests to Exact Dispatcher</label>
+        <sharedTo>
+            <role>Dispatcher</role>
+        </sharedTo>
+        <criteriaItems>
+            <field>Request_Status__c</field>
+            <operation>equals</operation>
+            <value>New</value>
+        </criteriaItems>
+        <includeRecordsOwnedByAll>false</includeRecordsOwnedByAll>
+    </sharingCriteriaRules>
+    <sharingOwnerRules>
+        <fullName>Service_Request_Sharing_with_Exact_Dispatcher</fullName>
+        <accessLevel>Edit</accessLevel>
+        <description>Shares Service Manager-owned service requests with the exact Dispatcher role only.</description>
+        <label>Service Request Sharing with Exact Dispatcher</label>
+        <sharedTo>
+            <role>Dispatcher</role>
+        </sharedTo>
+        <sharedFrom>
+            <roleAndSubordinatesInternal>Service_Manager</roleAndSubordinatesInternal>
+        </sharedFrom>
+    </sharingOwnerRules>
+</SharingRules>

@@ -1,0 +1,7 @@
+:host {
+    display: block;
+}
+
+.filters {
+    row-gap: 0.75rem;
+}

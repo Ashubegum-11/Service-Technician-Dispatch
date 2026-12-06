@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Labor_Cost__c</fullName>
+    <description>Currency amount recorded for labor on this work order.</description>
+    <inlineHelpText>Enter the labor cost recorded for this work order.</inlineHelpText>
+    <label>Labor Cost</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <trackTrending>false</trackTrending>
+    <type>Currency</type>
+</CustomField>

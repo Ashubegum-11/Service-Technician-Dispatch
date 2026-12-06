@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Expense_Number__c</fullName>
+    <description>System-generated sequence number identifying this service expense.</description>
+    <displayFormat>SE-{0000}</displayFormat>
+    <externalId>false</externalId>
+    <inlineHelpText>Automatically assigned when the expense is created.</inlineHelpText>
+    <label>Expense Number</label>
+    <trackTrending>false</trackTrending>
+    <type>AutoNumber</type>
+</CustomField>

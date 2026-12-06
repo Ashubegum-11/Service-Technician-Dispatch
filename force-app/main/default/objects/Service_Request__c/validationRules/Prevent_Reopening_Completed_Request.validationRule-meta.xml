@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Prevent_Reopening_Completed_Request</fullName>
+    <active>true</active>
+    <description>Prevents a completed service request status from being changed back to a non-completed state.</description>
+    <errorConditionFormula>AND(
+        NOT($Permission.Bypass_Validation),
+        ISCHANGED(Request_Status__c),
+        ISPICKVAL(PRIORVALUE(Request_Status__c), "Completed"),
+        NOT(ISPICKVAL(Request_Status__c, "Completed"))
+    )</errorConditionFormula>
+    <errorDisplayField>Request_Status__c</errorDisplayField>
+    <errorMessage>A completed Service Request cannot be reopened.</errorMessage>
+</ValidationRule>

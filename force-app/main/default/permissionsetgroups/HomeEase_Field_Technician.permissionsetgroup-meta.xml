@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PermissionSetGroup xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Field Technician least-privilege Epic B access.</description>
+    <hasActivationRequired>false</hasActivationRequired>
+    <label>HomeEase Field Technician</label>
+    <permissionSets>HomeEase_Field_Technician_Access</permissionSets>
+    <status>Updated</status>
+</PermissionSetGroup>

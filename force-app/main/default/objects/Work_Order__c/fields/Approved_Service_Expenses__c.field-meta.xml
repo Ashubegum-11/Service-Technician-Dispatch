@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Approved_Service_Expenses__c</fullName>
+    <description>Sum of Service Expense amounts for this Work Order where Approval Status is Approved.</description>
+    <inlineHelpText>Includes only Service Expenses linked to this Work Order with an Approved status.</inlineHelpText>
+    <label>Approved Service Expenses</label>
+    <summarizedField>Service_Expense__c.Amount__c</summarizedField>
+    <summaryFilterItems>
+        <field>Service_Expense__c.Approval_Status__c</field>
+        <operation>equals</operation>
+        <value>Approved</value>
+    </summaryFilterItems>
+    <summaryForeignKey>Service_Expense__c.Work_Order__c</summaryForeignKey>
+    <summaryOperation>sum</summaryOperation>
+    <trackTrending>false</trackTrending>
+    <type>Summary</type>
+</CustomField>

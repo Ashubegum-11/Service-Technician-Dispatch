@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Street_Address__c</fullName>
+    <description>Street portion of the customer&apos;s address.</description>
+    <inlineHelpText>Enter the street address for the customer.</inlineHelpText>
+    <label>Street Address</label>
+    <required>true</required>
+    <trackTrending>false</trackTrending>
+    <type>TextArea</type>
+</CustomField>

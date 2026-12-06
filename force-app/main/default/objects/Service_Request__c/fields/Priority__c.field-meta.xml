@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Priority__c</fullName>
+    <description>Urgency used by dispatch to prioritize the service request.</description>
+    <inlineHelpText>Select the priority that reflects the requested urgency.</inlineHelpText>
+    <label>Priority</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>Service_Category__c</controllingField>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Low</fullName>
+                <default>false</default>
+                <label>Low</label>
+            </value>
+            <value>
+                <fullName>Medium</fullName>
+                <default>true</default>
+                <label>Medium</label>
+            </value>
+            <value>
+                <fullName>High</fullName>
+                <default>false</default>
+                <label>High</label>
+            </value>
+            <value>
+                <fullName>Urgent</fullName>
+                <default>false</default>
+                <label>Urgent</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>AC Repair</controllingFieldValue>
+            <controllingFieldValue>Electrical</controllingFieldValue>
+            <controllingFieldValue>Plumbing</controllingFieldValue>
+            <controllingFieldValue>Appliance Repair</controllingFieldValue>
+            <controllingFieldValue>Other</controllingFieldValue>
+            <valueName>Low</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>AC Repair</controllingFieldValue>
+            <controllingFieldValue>Electrical</controllingFieldValue>
+            <controllingFieldValue>Plumbing</controllingFieldValue>
+            <controllingFieldValue>Appliance Repair</controllingFieldValue>
+            <controllingFieldValue>Other</controllingFieldValue>
+            <valueName>Medium</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>AC Repair</controllingFieldValue>
+            <controllingFieldValue>Electrical</controllingFieldValue>
+            <controllingFieldValue>Plumbing</controllingFieldValue>
+            <controllingFieldValue>Appliance Repair</controllingFieldValue>
+            <controllingFieldValue>Other</controllingFieldValue>
+            <valueName>High</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>AC Repair</controllingFieldValue>
+            <controllingFieldValue>Electrical</controllingFieldValue>
+            <controllingFieldValue>Plumbing</controllingFieldValue>
+            <valueName>Urgent</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

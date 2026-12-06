@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Service_Request__c</fullName>
+    <deleteConstraint>Restrict</deleteConstraint>
+    <description>Required lookup links an independently managed assignment to its request. Deleting a request is restricted while assignments exist.</description>
+    <inlineHelpText>Select the service request being assigned.</inlineHelpText>
+    <label>Service Request</label>
+    <referenceTo>Service_Request__c</referenceTo>
+    <relationshipLabel>Job Assignments</relationshipLabel>
+    <relationshipName>Job_Assignments</relationshipName>
+    <required>true</required>
+    <trackTrending>false</trackTrending>
+    <type>Lookup</type>
+</CustomField>

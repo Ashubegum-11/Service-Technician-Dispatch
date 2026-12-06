@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+    <defs><marker id="a" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#52606d"/></marker>
+    <style>text{font-family:Arial,sans-serif;fill:#172b4d}.title{font-size:34px;font-weight:700}.sub{font-size:17px;fill:#52606d}.head{font-size:22px;font-weight:700}.body{font-size:16px}.small{font-size:13px;fill:#52606d}.box{rx:16;stroke-width:2}.line{stroke:#52606d;stroke-width:3;fill:none;marker-end:url(#a)}</style></defs>
+    <rect width="1600" height="900" fill="#f5f8fc"/>
+    <text x="65" y="65" class="title">HomeEase Services — Salesforce Solution Architecture</text>
+    <text x="65" y="98" class="sub">Verified implementation view based on retrieved metadata and live evidence</text>
+    <rect x="55" y="150" width="250" height="620" fill="#fff" stroke="#1674c4" class="box"/>
+    <text x="82" y="195" class="head">USERS AND UI</text>
+    <rect x="85" y="240" width="190" height="95" fill="#e8f3ff" stroke="#74a9dc" class="box"/><text x="115" y="278" class="body">Salesforce Lightning</text><text x="115" y="306" class="small">Home, record pages, reports</text>
+    <rect x="85" y="375" width="190" height="95" fill="#e8f3ff" stroke="#74a9dc" class="box"/><text x="115" y="413" class="body">HomeEase App</text><text x="115" y="441" class="small">Tabs, utility bar, paths</text>
+    <rect x="85" y="510" width="190" height="95" fill="#e8f3ff" stroke="#74a9dc" class="box"/><text x="115" y="548" class="body">Technician Availability</text><text x="115" y="576" class="small">LWC and responsive view</text>
+    <rect x="85" y="645" width="190" height="95" fill="#e8f3ff" stroke="#74a9dc" class="box"/><text x="115" y="683" class="body">Dashboards</text><text x="115" y="711" class="small">Dispatcher / Service Manager</text>
+
+    <rect x="390" y="150" width="300" height="620" fill="#fff" stroke="#2f855a" class="box"/>
+    <text x="417" y="195" class="head">AUTOMATION AND LOGIC</text>
+    <rect x="425" y="240" width="230" height="95" fill="#ebf8ef" stroke="#75b798" class="box"/><text x="455" y="278" class="body">Validation Rules</text><text x="455" y="306" class="small">Eight active project rules</text>
+    <rect x="425" y="375" width="230" height="95" fill="#ebf8ef" stroke="#75b798" class="box"/><text x="455" y="413" class="body">Flows / Approval</text><text x="455" y="441" class="small">Before, after, screen, scheduled</text>
+    <rect x="425" y="510" width="230" height="95" fill="#ebf8ef" stroke="#75b798" class="box"/><text x="455" y="548" class="body">Apex Trigger / Handler</text><text x="455" y="576" class="small">Bulk dispatch orchestration</text>
+    <rect x="425" y="645" width="230" height="95" fill="#ebf8ef" stroke="#75b798" class="box"/><text x="455" y="683" class="body">Strategies / Queueable</text><text x="455" y="711" class="small">Custom Metadata + async audit</text>
+
+    <rect x="775" y="150" width="300" height="620" fill="#fff" stroke="#c77900" class="box"/>
+    <text x="802" y="195" class="head">SERVICE DATA MODEL</text>
+    <rect x="810" y="240" width="230" height="95" fill="#fff6e8" stroke="#e5ae59" class="box"/><text x="840" y="278" class="body">Customer / Request</text><text x="840" y="306" class="small">Core intake and relationship</text>
+    <rect x="810" y="375" width="230" height="95" fill="#fff6e8" stroke="#e5ae59" class="box"/><text x="840" y="413" class="body">Technician / Skills</text><text x="840" y="441" class="small">Eligibility and junction data</text>
+    <rect x="810" y="510" width="230" height="95" fill="#fff6e8" stroke="#e5ae59" class="box"/><text x="840" y="548" class="body">Assignment / Work Order</text><text x="840" y="576" class="small">Dispatch and service execution</text>
+    <rect x="810" y="645" width="230" height="95" fill="#fff6e8" stroke="#e5ae59" class="box"/><text x="840" y="683" class="body">Parts / Expenses / Feedback</text><text x="840" y="711" class="small">Completion and analytics</text>
+
+    <rect x="1160" y="150" width="360" height="620" fill="#fff" stroke="#7050a6" class="box"/>
+    <text x="1187" y="195" class="head">REPORTING AND SECURITY</text>
+    <rect x="1195" y="240" width="290" height="95" fill="#f3effa" stroke="#9a86c6" class="box"/><text x="1225" y="278" class="body">Profiles / Permission Sets</text><text x="1225" y="306" class="small">CRUD, FLS and persona access</text>
+    <rect x="1195" y="375" width="290" height="95" fill="#f3effa" stroke="#9a86c6" class="box"/><text x="1225" y="413" class="body">OWD / Roles / Sharing</text><text x="1225" y="441" class="small">Private and parent-controlled access</text>
+    <rect x="1195" y="510" width="290" height="95" fill="#f3effa" stroke="#9a86c6" class="box"/><text x="1225" y="548" class="body">Reports / Custom Types</text><text x="1225" y="576" class="small">Summary, matrix, joined, buckets</text>
+    <rect x="1195" y="645" width="290" height="95" fill="#f3effa" stroke="#9a86c6" class="box"/><text x="1225" y="683" class="body">Dashboard Components</text><text x="1225" y="711" class="small">Viewer mode and existing filters</text>
+
+    <path d="M275 420 C330 420 350 420 390 420" class="line"/><path d="M690 420 C730 420 750 420 775 420" class="line"/><path d="M1075 420 C1115 420 1128 420 1160 420" class="line"/>
+    <text x="65" y="825" class="small">Architecture boundary: Salesforce platform metadata, Apex, Flows, Lightning Experience, custom objects and reports.</text>
+    </svg>

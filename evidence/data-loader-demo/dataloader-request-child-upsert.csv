@@ -1,0 +1,2 @@
+Name,Demo_Source_Request_ID__c,Customer__c:Demo_Source_Customer_ID__c,Request_Status__c,Priority__c,Service_Category__c,Problem_Description__c,Service_Street_Address__c,Service_City__c,Service_Postal_Code__c
+Synthetic linked demo request,HE-IMPORT-20261204-REQ-001,HE-IMPORT-20261204-WIZ-001,Under Review,Low,Other,Synthetic migration demonstration child record,200 Demo Way,Hyderabad,500002

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Assigned_On__c</fullName>
+    <description>Date and time recorded for the job assignment.</description>
+    <inlineHelpText>Enter the date and time associated with this assignment.</inlineHelpText>
+    <label>Assigned On</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>DateTime</type>
+</CustomField>

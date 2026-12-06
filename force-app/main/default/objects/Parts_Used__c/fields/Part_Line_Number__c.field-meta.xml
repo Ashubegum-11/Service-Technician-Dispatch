@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Part_Line_Number__c</fullName>
+    <description>System-generated sequence number identifying this Parts Used line.</description>
+    <displayFormat>PU-{0000}</displayFormat>
+    <externalId>false</externalId>
+    <inlineHelpText>Automatically assigned when the part line is created.</inlineHelpText>
+    <label>Part Line Number</label>
+    <trackTrending>false</trackTrending>
+    <type>AutoNumber</type>
+</CustomField>

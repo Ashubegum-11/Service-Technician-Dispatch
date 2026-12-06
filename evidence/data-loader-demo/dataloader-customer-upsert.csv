@@ -1,0 +1,2 @@
+Name,Demo_Source_Customer_ID__c,Customer_Email__c,Customer_Type__c,Phone_Number__c,Street_Address__c,City__c,State__c,Postal_Code__c
+Synthetic Data Loader Customer,HE-IMPORT-20261204-DL-001,he.demo.dl.20261204.001@example.com,Commercial,9876501992,200 Demo Way,Hyderabad,Telangana,500002

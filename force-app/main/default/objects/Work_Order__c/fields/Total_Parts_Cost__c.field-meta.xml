@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Total_Parts_Cost__c</fullName>
+    <description>Sum of Line Total for Parts Used records related to this Work Order.</description>
+    <inlineHelpText>Roll-up sum of the Line Total on this Work Order&apos;s related Parts Used records.</inlineHelpText>
+    <label>Total Parts Cost</label>
+    <summarizedField>Parts_Used__c.Line_Total__c</summarizedField>
+    <summaryForeignKey>Parts_Used__c.Work_Order__c</summaryForeignKey>
+    <summaryOperation>sum</summaryOperation>
+    <trackTrending>false</trackTrending>
+    <type>Summary</type>
+</CustomField>

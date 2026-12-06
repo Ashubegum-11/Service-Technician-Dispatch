@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PermissionSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <customPermissions>
+        <enabled>true</enabled>
+        <name>Bypass_Validation</name>
+    </customPermissions>
+    <description>Grants the HomeEase validation bypass custom permission. Leave unassigned unless explicitly authorized.</description>
+    <hasActivationRequired>false</hasActivationRequired>
+    <label>HomeEase Validation Rule Bypass</label>
+</PermissionSet>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Assignment_Number__c</fullName>
+    <description>System-generated sequence number identifying this job assignment.</description>
+    <displayFormat>JA-{0000}</displayFormat>
+    <externalId>false</externalId>
+    <inlineHelpText>Automatically assigned when the job assignment is created.</inlineHelpText>
+    <label>Assignment Number</label>
+    <trackTrending>false</trackTrending>
+    <type>AutoNumber</type>
+</CustomField>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Work_Order__c</fullName>
+    <description>Master-detail makes the parts-used line a child of its work order because the line has no separate service-work lifecycle. Deleting the work order cascades to its parts-used lines.</description>
+    <inlineHelpText>Select the work order on which the part was used.</inlineHelpText>
+    <label>Work Order</label>
+    <referenceTo>Work_Order__c</referenceTo>
+    <relationshipLabel>Parts Used</relationshipLabel>
+    <relationshipName>Parts_Used</relationshipName>
+    <relationshipOrder>0</relationshipOrder>
+    <reparentableMasterDetail>false</reparentableMasterDetail>
+    <trackTrending>false</trackTrending>
+    <type>MasterDetail</type>
+    <writeRequiresMasterRead>true</writeRequiresMasterRead>
+</CustomField>

@@ -1,0 +1,21 @@
+<template>
+    <div class="filters slds-grid slds-wrap slds-gutters slds-p-horizontal_medium slds-p-top_small">
+        <div class="slds-col slds-size_1-of-1 slds-medium-size_2-of-3">
+            <lightning-input
+                type="search"
+                label="Search technicians"
+                placeholder="Search by name or email"
+                value={searchTerm}
+                onchange={handleSearchChange}>
+            </lightning-input>
+        </div>
+        <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-3">
+            <lightning-combobox
+                label="Availability"
+                value={availabilityFilter}
+                options={availabilityOptions}
+                onchange={handleAvailabilityChange}>
+            </lightning-combobox>
+        </div>
+    </div>
+</template>

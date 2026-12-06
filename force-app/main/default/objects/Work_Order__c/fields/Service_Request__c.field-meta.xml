@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Service_Request__c</fullName>
+    <deleteConstraint>Restrict</deleteConstraint>
+    <description>Required lookup ties the work order to its originating request while keeping both records independently managed. Deleting a request is restricted while work orders exist.</description>
+    <inlineHelpText>Select the service request fulfilled by this work order.</inlineHelpText>
+    <label>Service Request</label>
+    <referenceTo>Service_Request__c</referenceTo>
+    <relationshipLabel>Work Orders</relationshipLabel>
+    <relationshipName>Work_Orders</relationshipName>
+    <required>true</required>
+    <trackTrending>false</trackTrending>
+    <type>Lookup</type>
+</CustomField>

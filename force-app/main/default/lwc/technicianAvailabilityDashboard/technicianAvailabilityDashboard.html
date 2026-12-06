@@ -1,0 +1,82 @@
+<template>
+    <lightning-card title={title} icon-name="standard:service_appointment">
+        <div slot="actions">
+            <lightning-button-icon
+                icon-name="utility:refresh"
+                alternative-text="Refresh technician availability"
+                title="Refresh"
+                onclick={handleRefresh}
+                disabled={isLoading}>
+            </lightning-button-icon>
+        </div>
+
+        <div class="dashboard-content">
+            <template lwc:if={isLoading}>
+                <div class="loading-container">
+                    <lightning-spinner alternative-text="Loading technicians" size="small"></lightning-spinner>
+                </div>
+            </template>
+
+            <template lwc:if={error}>
+                <div class="slds-p-around_medium" role="alert">
+                    <p class="slds-text-color_error">{error}</p>
+                    <lightning-button
+                        class="slds-m-top_small"
+                        label="Retry"
+                        variant="neutral"
+                        onclick={handleRetry}
+                        disabled={isLoading}>
+                    </lightning-button>
+                </div>
+            </template>
+
+            <template lwc:elseif={hasTechnicians}>
+                <c-technician-availability-filters
+                    availability-options={availabilityOptions}
+                    onfilterchange={handleFilterChange}>
+                </c-technician-availability-filters>
+                <p class="slds-p-horizontal_medium slds-p-top_small slds-text-body_small" aria-live="polite">
+                    Showing {filteredTechnicians.length} of {technicians.length} technicians.
+                </p>
+                <template lwc:if={hasFilteredTechnicians}>
+                    <div class="desktop-table">
+                        <lightning-datatable
+                            key-field="Id"
+                            data={filteredTechnicians}
+                            columns={columns}
+                            hide-checkbox-column>
+                        </lightning-datatable>
+                    </div>
+                    <div class="mobile-list slds-p-horizontal_medium">
+                        <template for:each={filteredTechnicians} for:item="technician">
+                            <article key={technician.Id} class="technician-card slds-box slds-m-bottom_small">
+                                <h3 class="slds-text-heading_small">{technician.Name}</h3>
+                                <dl class="slds-list_horizontal slds-wrap slds-m-top_x-small">
+                                    <dt class="slds-item_label">Email</dt>
+                                    <dd class="slds-item_detail">{technician.email}</dd>
+                                    <dt class="slds-item_label">Phone</dt>
+                                    <dd class="slds-item_detail">{technician.phoneNumber}</dd>
+                                    <dt class="slds-item_label">Experience</dt>
+                                    <dd class="slds-item_detail">{technician.experienceYears} years</dd>
+                                    <dt class="slds-item_label">Availability</dt>
+                                    <dd class="slds-item_detail">{technician.availabilityStatus}</dd>
+                                </dl>
+                            </article>
+                        </template>
+                    </div>
+                </template>
+                <template lwc:else>
+                    <div class="slds-p-around_medium slds-text-align_center">
+                        <p>No technicians match the current filters.</p>
+                    </div>
+                </template>
+            </template>
+
+            <template lwc:elseif={isEmpty}>
+                <div class="slds-p-around_medium slds-text-align_center">
+                    <p>No technicians are available to display.</p>
+                </div>
+            </template>
+        </div>
+    </lightning-card>
+</template>

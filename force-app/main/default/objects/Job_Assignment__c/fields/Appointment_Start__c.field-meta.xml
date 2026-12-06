@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Appointment_Start__c</fullName>
+    <description>Planned start date and time for the technician appointment.</description>
+    <inlineHelpText>Enter the scheduled appointment start date and time.</inlineHelpText>
+    <label>Appointment Start</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>DateTime</type>
+</CustomField>

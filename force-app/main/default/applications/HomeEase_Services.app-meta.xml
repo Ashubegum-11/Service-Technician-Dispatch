@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomApplication xmlns="http://soap.sforce.com/2006/04/metadata">
+    <actionOverrides>
+        <actionName>Tab</actionName>
+        <content>Home_Page_Default</content>
+        <formFactor>Large</formFactor>
+        <skipRecordTypeSelect>false</skipRecordTypeSelect>
+        <type>Flexipage</type>
+        <pageOrSobjectType>standard-home</pageOrSobjectType>
+    </actionOverrides>
+    <brand>
+        <headerColor>#0070D2</headerColor>
+        <shouldOverrideOrgTheme>false</shouldOverrideOrgTheme>
+    </brand>
+    <description>Service Technician Dispatch Management App</description>
+    <formFactors>Small</formFactors>
+    <formFactors>Large</formFactors>
+    <isNavAutoTempTabsDisabled>false</isNavAutoTempTabsDisabled>
+    <isNavPersonalizationDisabled>false</isNavPersonalizationDisabled>
+    <isNavTabPersistenceDisabled>false</isNavTabPersistenceDisabled>
+    <isOmniPinnedViewEnabled>false</isOmniPinnedViewEnabled>
+    <label>HomeEase Services</label>
+    <navType>Standard</navType>
+    <profileActionOverrides>
+        <actionName>Tab</actionName>
+        <content>Home_Page_Field_Technician</content>
+        <formFactor>Large</formFactor>
+        <pageOrSobjectType>standard-home</pageOrSobjectType>
+        <type>Flexipage</type>
+        <profile>HomeEase Dispatcher Base</profile>
+    </profileActionOverrides>
+    <tabs>standard-home</tabs>
+    <tabs>Customer__c</tabs>
+    <tabs>Technician__c</tabs>
+    <tabs>Skill__c</tabs>
+    <tabs>Technician_Skill__c</tabs>
+    <tabs>Service_Request__c</tabs>
+    <tabs>Job_Assignment__c</tabs>
+    <tabs>Work_Order__c</tabs>
+    <tabs>Parts_Used__c</tabs>
+    <tabs>Service_Expense__c</tabs>
+    <tabs>Customer_Feedback__c</tabs>
+    <tabs>standard-report</tabs>
+    <tabs>standard-Dashboard</tabs>
+    <uiType>Lightning</uiType>
+    <utilityBar>HomeEase_Services_UtilityBar</utilityBar>
+</CustomApplication>

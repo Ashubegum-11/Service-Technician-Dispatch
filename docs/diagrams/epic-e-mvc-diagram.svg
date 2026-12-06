@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="840" viewBox="0 0 1440 840" role="img" aria-labelledby="title desc">
+  <title id="title">HomeEase Technician Availability MVC</title>
+  <desc id="desc">Model, view, and controller mapping for the Technician Availability Lightning Web Component.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#52606d"/></marker>
+    <style>
+      text{font-family:Arial,sans-serif;fill:#172b4d}.title{font-size:30px;font-weight:700}.sub{font-size:16px;fill:#52606d}.head{font-size:23px;font-weight:700}.label{font-size:16px;font-weight:700}.body{font-size:15px}.small{font-size:13px;fill:#52606d}.box{stroke-width:2;rx:16}.line{stroke:#52606d;stroke-width:3;fill:none;marker-end:url(#arrow)}.lightline{stroke:#64748b;stroke-width:2.4;fill:none;marker-end:url(#arrow);stroke-dasharray:7 6}
+    </style>
+  </defs>
+  <rect width="1440" height="840" fill="#f5f8fc"/>
+  <text x="64" y="62" class="title">HomeEase Services — Technician Availability MVC</text>
+  <text x="64" y="94" class="sub">Existing Salesforce implementation and runtime data flow</text>
+  <rect x="55" y="145" width="385" height="590" fill="#e8f3ff" stroke="#1674c4" class="box"/>
+  <text x="82" y="190" class="head">MODEL</text>
+  <text x="82" y="220" class="small">Salesforce data + server-side access</text>
+  <rect x="82" y="260" width="330" height="125" fill="#fff" stroke="#74a9dc" class="box"/>
+  <text x="108" y="298" class="label">Technician__c (SObject)</text>
+  <text x="108" y="329" class="body">Name, Email__c, Phone_Number__c</text>
+  <text x="108" y="355" class="body">Experience_Years__c, Availability_Status__c</text>
+  <rect x="82" y="425" width="330" height="115" fill="#fff" stroke="#74a9dc" class="box"/>
+  <text x="108" y="464" class="label">TechnicianAvailabilityRow</text>
+  <text x="108" y="493" class="body">Wrapper DTO maps queried fields</text>
+  <text x="108" y="518" class="body">No Service Area field is exposed</text>
+  <rect x="82" y="580" width="330" height="115" fill="#fff" stroke="#74a9dc" class="box"/>
+  <text x="108" y="620" class="label">TechAvailabilityController</text>
+  <text x="108" y="650" class="body">with sharing · WITH USER_MODE</text>
+  <text x="108" y="675" class="body">getTechnicians() · ordered results</text>
+
+  <rect x="500" y="145" width="385" height="590" fill="#ebf8ef" stroke="#2f855a" class="box"/>
+  <text x="527" y="190" class="head">CONTROLLER</text>
+  <text x="527" y="220" class="small">Client interaction and coordination</text>
+  <rect x="527" y="260" width="330" height="160" fill="#fff" stroke="#75b798" class="box"/>
+  <text x="553" y="298" class="label">technicianAvailabilityDashboard.js</text>
+  <text x="553" y="329" class="body">@wire Apex · refreshApex</text>
+  <text x="553" y="355" class="body">Imperative retry · error handling</text>
+  <text x="553" y="381" class="body">Search + availability filtering</text>
+  <text x="553" y="407" class="body">Loading, empty, toast states</text>
+  <rect x="527" y="465" width="330" height="135" fill="#fff" stroke="#75b798" class="box"/>
+  <text x="553" y="503" class="label">technicianAvailabilityFilters.js</text>
+  <text x="553" y="534" class="body">@api availabilityOptions</text>
+  <text x="553" y="560" class="body">Emits filterchange custom event</text>
+  <text x="553" y="586" class="body">Parent handles child filter state</text>
+
+  <rect x="945" y="145" width="440" height="590" fill="#fff6e8" stroke="#c77900" class="box"/>
+  <text x="972" y="190" class="head">VIEW</text>
+  <text x="972" y="220" class="small">Rendered interface and responsive styling</text>
+  <rect x="972" y="260" width="385" height="160" fill="#fff" stroke="#e5ae59" class="box"/>
+  <text x="998" y="298" class="label">technicianAvailabilityDashboard.html</text>
+  <text x="998" y="329" class="body">Card · refresh · datatable</text>
+  <text x="998" y="355" class="body">Conditional loading / error / empty views</text>
+  <text x="998" y="381" class="body">Child filters and result count</text>
+  <text x="998" y="407" class="body">SLDS markup and accessible labels</text>
+  <rect x="972" y="465" width="385" height="135" fill="#fff" stroke="#e5ae59" class="box"/>
+  <text x="998" y="503" class="label">HTML + CSS (parent and child)</text>
+  <text x="998" y="534" class="body">SLDS grid wraps controls on narrow screens</text>
+  <text x="998" y="560" class="body">1-column mobile / 2-column medium+ layout</text>
+  <text x="998" y="586" class="body">lightning-datatable responsive container</text>
+
+  <path d="M412 483 C465 483 470 483 527 360" class="line"/>
+  <text x="437" y="444" class="small">query + DTO</text>
+  <path d="M857 350 C900 350 918 350 972 350" class="line"/>
+  <text x="880" y="329" class="small">state</text>
+  <path d="M972 515 C920 515 906 515 857 530" class="lightline"/>
+  <text x="881" y="555" class="small">custom event</text>
+  <path d="M412 640 C465 640 470 640 527 530" class="lightline"/>
+  <text x="437" y="680" class="small">Apex response</text>
+  <text x="64" y="795" class="small">MVC mapping: Model = Technician__c / wrapper / Apex query · View = LWC HTML / CSS · Controller = LWC JavaScript / Apex controller</text>
+</svg>

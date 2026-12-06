@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Alternate_Phone__c</fullName>
+    <description>Secondary phone number for contacting the customer.</description>
+    <inlineHelpText>Enter an alternate phone number for this customer.</inlineHelpText>
+    <label>Alternate Phone</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Phone</type>
+</CustomField>

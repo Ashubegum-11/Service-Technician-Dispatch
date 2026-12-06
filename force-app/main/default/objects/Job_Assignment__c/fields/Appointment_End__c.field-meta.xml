@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Appointment_End__c</fullName>
+    <description>Scheduled end date and time for the job assignment.</description>
+    <inlineHelpText>Enter the scheduled end date and time.</inlineHelpText>
+    <label>Appointment End</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>DateTime</type>
+</CustomField>

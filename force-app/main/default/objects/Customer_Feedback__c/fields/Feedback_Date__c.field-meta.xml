@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Feedback_Date__c</fullName>
+    <description>Date associated with this customer feedback record.</description>
+    <inlineHelpText>Enter the date of the feedback.</inlineHelpText>
+    <label>Feedback Date</label>
+    <required>true</required>
+    <trackTrending>false</trackTrending>
+    <type>Date</type>
+</CustomField>

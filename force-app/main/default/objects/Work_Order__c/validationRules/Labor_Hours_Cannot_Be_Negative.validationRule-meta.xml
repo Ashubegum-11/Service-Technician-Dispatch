@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Labor_Hours_Cannot_Be_Negative</fullName>
+    <active>true</active>
+    <description>Prevents negative labor hours on work orders</description>
+    <errorConditionFormula>AND(NOT($Permission.Bypass_Validation), Labor_Hours__c &lt; 0)</errorConditionFormula>
+    <errorDisplayField>Labor_Hours__c</errorDisplayField>
+    <errorMessage>Labor Hours cannot be negative</errorMessage>
+</ValidationRule>

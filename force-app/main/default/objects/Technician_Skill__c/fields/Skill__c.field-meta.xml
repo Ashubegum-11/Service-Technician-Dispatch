@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Skill__c</fullName>
+    <description>Master-detail makes this junction record a child of a skill; deleting the skill cascades to its technician-skill links.</description>
+    <inlineHelpText>Select the skill represented by this technician-skill link.</inlineHelpText>
+    <label>Skill</label>
+    <referenceTo>Skill__c</referenceTo>
+    <relationshipLabel>Technician Skills</relationshipLabel>
+    <relationshipName>Technician_Skills</relationshipName>
+    <relationshipOrder>1</relationshipOrder>
+    <reparentableMasterDetail>false</reparentableMasterDetail>
+    <trackTrending>false</trackTrending>
+    <type>MasterDetail</type>
+    <writeRequiresMasterRead>true</writeRequiresMasterRead>
+</CustomField>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Job_Assignment__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <description>Optional lookup associates a work order with an assignment when one exists. If the assignment is deleted, the work order remains and this link is cleared.</description>
+    <inlineHelpText>Select the related job assignment if the work order has one.</inlineHelpText>
+    <label>Job Assignment</label>
+    <lookupFilter>
+        <active>true</active>
+        <filterItems>
+            <field>Job_Assignment__c.Service_Request__c</field>
+            <operation>equals</operation>
+            <valueField>$Source.Service_Request__c</valueField>
+        </filterItems>
+        <isOptional>false</isOptional>
+    </lookupFilter>
+    <referenceTo>Job_Assignment__c</referenceTo>
+    <relationshipLabel>Work Orders</relationshipLabel>
+    <relationshipName>Work_Order_Assignments</relationshipName>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Lookup</type>
+</CustomField>

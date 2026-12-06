@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PermissionSetGroup xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Read-only Work Order insight access for authorized viewer personas. Intentionally unassigned until persona access is approved.</description>
+    <hasActivationRequired>false</hasActivationRequired>
+    <label>HomeEase Work Order Insights</label>
+    <permissionSets>HomeEase_Work_Order_Insight_Read</permissionSets>
+    <status>Updated</status>
+</PermissionSetGroup>
