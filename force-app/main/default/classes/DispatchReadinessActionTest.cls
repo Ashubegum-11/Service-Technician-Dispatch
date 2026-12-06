@@ -1,7 +1,7 @@
 @IsTest
 private class DispatchReadinessActionTest {
     private static String activeCategory() {
-        for (Schema.PicklistEntry entry : Schema.SObjectType.Service_Request__c.fields.Service_Category__c.getDescribe().getPicklistValues()) {
+        for (Schema.PicklistEntry entry : Schema.SObjectType.Service_Request__c.fields.Service_Category__c.getPicklistValues()) {
             if (entry.isActive()) {
                 return entry.getValue();
             }

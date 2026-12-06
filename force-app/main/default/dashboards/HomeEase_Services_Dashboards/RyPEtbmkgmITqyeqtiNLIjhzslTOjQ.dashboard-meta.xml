@@ -7,33 +7,6 @@
     <colorPalette>unity</colorPalette>
     <dashboardChartTheme>light</dashboardChartTheme>
     <dashboardColorPalette>unity</dashboardColorPalette>
-    <dashboardFilters>
-        <dashboardFilterOptions>
-            <operator>equals</operator>
-            <values>Created</values>
-        </dashboardFilterOptions>
-        <dashboardFilterOptions>
-            <operator>equals</operator>
-            <values>Scheduled</values>
-        </dashboardFilterOptions>
-        <dashboardFilterOptions>
-            <operator>equals</operator>
-            <values>In Progress</values>
-        </dashboardFilterOptions>
-        <dashboardFilterOptions>
-            <operator>equals</operator>
-            <values>On Hold</values>
-        </dashboardFilterOptions>
-        <dashboardFilterOptions>
-            <operator>equals</operator>
-            <values>Completed</values>
-        </dashboardFilterOptions>
-        <dashboardFilterOptions>
-            <operator>equals</operator>
-            <values>Cancelled</values>
-        </dashboardFilterOptions>
-        <name>Work Order Status</name>
-    </dashboardFilters>
     <dashboardGridLayout>
         <dashboardGridComponents>
             <colSpan>6</colSpan>
@@ -46,9 +19,6 @@
                     <column>RowCount</column>
                 </chartSummary>
                 <componentType>Bar</componentType>
-                <dashboardFilterColumns>
-                    <column>Work_Order__c.Work_Order_Status__c</column>
-                </dashboardFilterColumns>
                 <decimalPrecision>-1</decimalPrecision>
                 <displayUnits>Auto</displayUnits>
                 <drillEnabled>false</drillEnabled>
@@ -87,9 +57,6 @@
                     <column>Service_Expense__c.Amount__c</column>
                 </chartSummary>
                 <componentType>Bar</componentType>
-                <dashboardFilterColumns>
-                    <column>Work_Order__c.Work_Order_Status__c</column>
-                </dashboardFilterColumns>
                 <decimalPrecision>-1</decimalPrecision>
                 <displayUnits>Auto</displayUnits>
                 <drillEnabled>false</drillEnabled>
@@ -128,9 +95,6 @@
                     <column>Parts_Used__c.Line_Total__c</column>
                 </chartSummary>
                 <componentType>Bar</componentType>
-                <dashboardFilterColumns>
-                    <column>Work_Order__c.Work_Order_Status__c</column>
-                </dashboardFilterColumns>
                 <decimalPrecision>-1</decimalPrecision>
                 <displayUnits>Auto</displayUnits>
                 <drillEnabled>false</drillEnabled>
@@ -168,9 +132,6 @@
                     <column>RowCount</column>
                 </chartSummary>
                 <componentType>Bar</componentType>
-                <dashboardFilterColumns>
-                    <column>Work_Order__c$Work_Order_Status__c</column>
-                </dashboardFilterColumns>
                 <decimalPrecision>-1</decimalPrecision>
                 <displayUnits>Auto</displayUnits>
                 <drillEnabled>false</drillEnabled>
@@ -332,8 +293,6 @@
     </dashboardGridLayout>
     <dashboardType>LoggedInUser</dashboardType>
     <isGridLayout>true</isGridLayout>
-    <owner>ashubegum548.bb414ea222c2@agentforce.com</owner>
-    <runningUser>ashubegum548.bb414ea222c2@agentforce.com</runningUser>
     <textColor>#000000</textColor>
     <title>Service Manager Dashboard</title>
     <titleColor>#000000</titleColor>

@@ -21,14 +21,6 @@
     <isOmniPinnedViewEnabled>false</isOmniPinnedViewEnabled>
     <label>HomeEase Services</label>
     <navType>Standard</navType>
-    <profileActionOverrides>
-        <actionName>Tab</actionName>
-        <content>Home_Page_Field_Technician</content>
-        <formFactor>Large</formFactor>
-        <pageOrSobjectType>standard-home</pageOrSobjectType>
-        <type>Flexipage</type>
-        <profile>HomeEase Dispatcher Base</profile>
-    </profileActionOverrides>
     <tabs>standard-home</tabs>
     <tabs>Customer__c</tabs>
     <tabs>Technician__c</tabs>

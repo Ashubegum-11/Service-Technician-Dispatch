@@ -53,12 +53,48 @@ private class EpicCApprovalProcessTest {
     }
 
     private static User notificationTestUser() {
-        return [
+        List<User> existing = [
             SELECT Id
             FROM User
             WHERE Alias = 'tdisp' AND IsActive = true
             LIMIT 1
         ];
+        if (!existing.isEmpty()) {
+            return existing[0];
+        }
+        String token = String.valueOf(DateTime.now().getTime()) +
+            String.valueOf(Crypto.getRandomInteger()).replace('-', '');
+        Profile standardProfile = [
+            SELECT Id
+            FROM Profile
+            WHERE Name = 'Standard User'
+            LIMIT 1
+        ];
+        User testUser = new User(
+            ProfileId = standardProfile.Id,
+            Alias = 'tdisp',
+            Email = 'tdisp-' + token + '@example.test',
+            EmailEncodingKey = 'UTF-8',
+            LastName = 'Test Dispatcher',
+            LanguageLocaleKey = 'en_US',
+            LocaleSidKey = 'en_US',
+            TimeZoneSidKey = 'America/Los_Angeles',
+            Username = 'tdisp-' + token + '@example.test'
+        );
+        System.runAs(new User(Id = UserInfo.getUserId())) {
+            insert testUser;
+            PermissionSet dispatcherAccess = [
+                SELECT Id
+                FROM PermissionSet
+                WHERE Name = 'Service_Technician_Access'
+                LIMIT 1
+            ];
+            insert new PermissionSetAssignment(
+                AssigneeId = testUser.Id,
+                PermissionSetId = dispatcherAccess.Id
+            );
+        }
+        return testUser;
     }
 
     private static Id submitExpense(Service_Expense__c expense) {

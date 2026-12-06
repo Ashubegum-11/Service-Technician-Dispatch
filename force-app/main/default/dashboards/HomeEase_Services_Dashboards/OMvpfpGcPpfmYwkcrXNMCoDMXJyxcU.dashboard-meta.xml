@@ -246,7 +246,7 @@
                 </chartSummary>
                 <componentType>Gauge</componentType>
                 <decimalPrecision>-1</decimalPrecision>
-                <displayUnits>Full Number</displayUnits>
+                <displayUnits>Auto</displayUnits>
                 <gaugeMax>100.0</gaugeMax>
                 <gaugeMin>0.0</gaugeMin>
                 <groupingSortProperties/>
@@ -270,8 +270,6 @@
     </dashboardGridLayout>
     <dashboardType>LoggedInUser</dashboardType>
     <isGridLayout>true</isGridLayout>
-    <owner>ashubegum548.bb414ea222c2@agentforce.com</owner>
-    <runningUser>ashubegum548.bb414ea222c2@agentforce.com</runningUser>
     <textColor>#000000</textColor>
     <title>Dispatcher Dashboard</title>
     <titleColor>#000000</titleColor>
