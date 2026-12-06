@@ -3,7 +3,8 @@
 A Salesforce CRM capstone for **HomeEase Services**, a residential and commercial home-service provider. It takes service requests from customers, dispatches the best-matched technician, tracks work orders, parts, expenses and customer feedback, and reports on operations.
 
 - **Learner:** Ashu Begum (23P61A0516)
-- **Org:** Salesforce Developer Edition `HomeEaseDev`
+- - **Source org:** Salesforce Developer Edition `HomeEaseDev`
+- **Deployment target:** second Developer Edition org `HomeEaseDev2`
 - **Full documentation:** [docs/HomeEase_Services_Project_Implementation_Documentation.docx](docs/HomeEase_Services_Project_Implementation_Documentation.docx)
 
 ## Architecture
@@ -46,7 +47,7 @@ Ten custom objects and eleven relationships: Customer, Service Request, Technici
 - A multi-step approval process on Service Expense.
 - Apex handles technician selection (strategy pattern), invocable read-only actions and the LWC controller.
 
-> **Note:** `force-app/.../flows/Escalate_Overdue_New_Requests.flow-meta.xml` is the corrected, bulk-safe version (one update after the loop). It has not been deployed to the org. See the root-cause analysis in the documentation (Epic F.4) before deploying.
+> **Note:** `Escalate_Overdue_New_Requests.flow-meta.xml` is the corrected, bulk-safe version (one update after the loop). See the root-cause analysis in the documentation (Epic F.4).
 
 ## Lightning Web Components
 
