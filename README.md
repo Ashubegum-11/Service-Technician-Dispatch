@@ -3,8 +3,8 @@
 A Salesforce CRM capstone for **HomeEase Services**, a residential and commercial home-service provider. It takes service requests from customers, dispatches the best-matched technician, tracks work orders, parts, expenses and customer feedback, and reports on operations.
 
 - **Learner:** Ashu Begum (23P61A0516)
-- - **Source org:** Salesforce Developer Edition `HomeEaseDev`
-- **Deployment target:** second Developer Edition org `HomeEaseDev2`
+- **Source org:** Salesforce Developer Edition `HomeEaseDev` (metadata retrieved with Salesforce CLI)
+- **Deployment target:** second free Developer Edition org `HomeEaseDev2` (deployed with all local tests run)
 - **Full documentation:** [docs/HomeEase_Services_Project_Implementation_Documentation.docx](docs/HomeEase_Services_Project_Implementation_Documentation.docx)
 
 ## Architecture
@@ -28,9 +28,13 @@ flowchart LR
 
 The dispatch path is bulk-oriented, uses a strategy interface chosen from Custom Metadata, and has a global on/off switch. Class and MVC diagrams are in [docs/diagrams](docs/diagrams).
 
+![Apex class diagram](docs/diagrams/apex-class-diagram.png)
+
 ## Data model
 
 Ten custom objects and eleven relationships: Customer, Service Request, Technician, Skill, Technician Skill (junction), Job Assignment, Work Order, Parts Used, Service Expense and Customer Feedback. Work Order has roll-up summaries (total parts cost, total and approved service expenses), a work-duration formula and a cross-object customer-name formula. Two External ID fields support upsert loads. See [docs/field-dictionary.md](docs/field-dictionary.md) (74 custom fields).
+
+![Entity relationship diagram](docs/diagrams/er-diagram.png)
 
 ## Security
 
@@ -57,9 +61,23 @@ Ten custom objects and eleven relationships: Customer, Service Request, Technici
 
 Eight standard reports plus a joined report, two custom report types, a Service Manager dashboard and a Dispatcher dashboard. Catalogue and screenshots are in the documentation (Epic H).
 
+## Screenshots
+
+| Dispatcher dashboard | Service Manager dashboard |
+|---|---|
+| ![Dispatcher dashboard](evidence/screenshots/dispatcher-dashboard.png) | ![Service Manager dashboard](evidence/screenshots/service-manager-dashboard.png) |
+
+| Technician availability (LWC) | Open service requests |
+|---|---|
+| ![Technician availability](evidence/screenshots/technician-availability.png) | ![Open service requests](evidence/screenshots/open-service-requests.png) |
+
+| Job assignments by technician | Service expenses by approval status |
+|---|---|
+| ![Job assignments by technician](evidence/screenshots/job-assignments-by-technician.png) | ![Service expenses by approval status](evidence/screenshots/service-expenses-approval-status.png) |
+
 ## Tests
 
-Latest full `RunLocalTests` run `707gL00001iOcp3`: **39 of 39 passed, 90% org-wide coverage**, every class at or above 85.2%. Tests cover positive, negative, 200-record bulk and `System.runAs` cases. Details are in the documentation (Epic D).
+Deployed to `HomeEaseDev2` with `--test-level RunLocalTests`: **41 of 41 tests passed**. A separate full local run (`707bm00001cmz7q`) passed 100% with **88% org-wide coverage**, and every class is at 84% or higher. Tests cover positive, negative, 200-record bulk and `System.runAs` cases. The source org's earlier run was 39 of 39 with 90% coverage; details are in the documentation (Epic D).
 
 ## Repository layout
 
@@ -70,12 +88,40 @@ Latest full `RunLocalTests` run `707gL00001iOcp3`: **39 of 39 passed, 90% org-wi
 | `evidence/` | Report/dashboard screenshots and Data Loader sample CSVs |
 | `sfdx-project.json` | Salesforce DX project definition (API 67.0) |
 
+## Deployment verification
+
+The project was retrieved from `HomeEaseDev` with Salesforce CLI, kept in Git, and deployed to a second free Developer Edition org with all local tests run.
+
+| Item | Result |
+|---|---|
+| Target org | `HomeEaseDev2` (Developer Edition) |
+| Date | 7 December 2026 |
+| Deploy ID | `0Afbm00000rJmdVCAS` |
+| Components | 219 of 219 deployed |
+| Tests (`RunLocalTests`) | 41 of 41 passed |
+| Org-wide coverage | 88% |
+
+![Second org deployment](evidence/screenshots/second-org-deployment.png)
+
+### Differences from the source org
+
+Deploying to a clean org needed a few changes, because the original snapshot depended on things that only existed in the source org:
+
+- Added the roles (CEO > Service Manager > Dispatcher > Field Technician), the `Service_Request_Queue` queue, the report and dashboard folders, the custom tabs, the custom report types and the Service Expense workflow field updates.
+- Added the `HomeEase_Full_Access` permission set and Admin profile access, because deployed fields get no field-level security by default.
+- The two approval processes name the target org's user as approver (`23p61a0516.061754807767@agentforce.com`). Change this to a valid user in your own org.
+- Removed the Work Order Status filter from the Service Manager dashboard and the first-org usernames from both dashboards.
+- Removed the Field Technician home-page override from the app, which pointed to a profile that exists only in the source org.
+- `EpicCApprovalProcessTest` now creates its own test user when none exists, and `DispatchReadinessActionTest` no longer calls an invalid `getDescribe()`.
+
 ## Deploy and test
 
 ```bash
-sf org login web --alias HomeEaseDev
-sf project deploy start --source-dir force-app --target-org HomeEaseDev
-sf apex run test --test-level RunLocalTests --code-coverage --result-format human --wait 20 --target-org HomeEaseDev
+sf org login web --alias HomeEaseDev2
+sf project deploy start --source-dir force-app --target-org HomeEaseDev2 --test-level NoTestRun --wait 30
+sf org assign permset --name HomeEase_Full_Access --target-org HomeEaseDev2
+sf project deploy start --source-dir force-app --target-org HomeEaseDev2 --test-level RunLocalTests --wait 30
+sf apex run test --test-level RunLocalTests --code-coverage --result-format human --wait 20 --target-org HomeEaseDev2
 ```
 
-Review the deployment first: the source is a snapshot of org metadata, and the note above about the overdue Flow applies.
+The first deploy creates the objects and the permission set, which is then assigned to your user so the tests can read and write the custom fields.
