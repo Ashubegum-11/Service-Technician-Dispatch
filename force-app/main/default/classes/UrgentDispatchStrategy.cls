@@ -83,6 +83,8 @@ public class UrgentDispatchStrategy extends AbstractServiceRequestDispatchStrate
 
             if (selectedTechnicianId != null) {
                 selectedTechnicianByRequestId.put(request.Id, selectedTechnicianId);
+                // Count this pick as open work so the rest of the batch spreads across technicians.
+                openAssignmentCounts.put(selectedTechnicianId, lowestAssignmentCount + 1);
             }
         }
 

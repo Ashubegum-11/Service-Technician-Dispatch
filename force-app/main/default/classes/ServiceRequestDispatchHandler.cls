@@ -16,6 +16,22 @@ public class ServiceRequestDispatchHandler {
         return control != null && control.Dispatch_Enabled__c;
     }
 
+    private static void enqueueDispatchAudit(Set<Id> requestIds) {
+        if (requestIds == null || requestIds.isEmpty()) {
+            return;
+        }
+        // Never let the audit job break dispatch: skip it when already asynchronous or at the queueable limit.
+        if (System.isQueueable() || System.isBatch() || System.isFuture() ||
+            Limits.getQueueableJobs() >= Limits.getLimitQueueableJobs()) {
+            return;
+        }
+        try {
+            System.enqueueJob(new DispatchAuditQueueable(requestIds));
+        } catch (Exception queueError) {
+            System.debug(LoggingLevel.WARN, 'Dispatch audit could not be queued: ' + queueError.getMessage());
+        }
+    }
+
     public static void handleAfterInsert(List<Service_Request__c> newRequests) {
         if (isExecuting) {
             return;
@@ -92,6 +108,7 @@ public class ServiceRequestDispatchHandler {
                 ));
             }
             insert assignments;
+            enqueueDispatchAudit(new Set<Id>(technicianByRequestId.keySet()));
         } catch (DispatchSelector.DispatchSelectorException dispatchError) {
         for (Service_Request__c requestRecord : newRequests) {
             if (requestRecord != null) {
