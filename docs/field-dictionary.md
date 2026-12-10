@@ -1,6 +1,6 @@
 # HomeEase Services — Field Dictionary
 
-Generated from the 4 December 2026 metadata retrieval from HomeEaseDev. Salesforce API field definitions remain authoritative. Master-detail fields are inherently required even if the CustomField required flag is omitted.
+Generated from the 4 December 2026 metadata retrieval from HomeEaseDev and updated on 9 December 2026 with Account__c and Site_Contact__c (76 custom fields). Salesforce API field definitions remain authoritative. Master-detail fields are inherently required even if the CustomField required flag is omitted.
 
 | Object | Field API name | Label | Type | Required | Length / precision | External ID / unique | Help text / description |
 |---|---|---|---|---|---|---|---|
@@ -10,6 +10,7 @@ Generated from the 4 December 2026 metadata retrieval from HomeEaseDev. Salesfor
 | `Customer_Feedback__c` | `Feedback_Number__c` | Feedback Number | AutoNumber | false / optional |  | External ID: false; unique: false | Automatically assigned when the feedback record is created. — System-generated sequence number identifying this customer feedback record. |
 | `Customer_Feedback__c` | `Rating__c` | Rating | Picklist | true |  | External ID: false; unique: false | Select the rating that reflects the customer's feedback. — Customer rating recorded for the service experience. |
 | `Customer_Feedback__c` | `Work_Order__c` | Work Order | MasterDetail | true (master-detail) |  | External ID: false; unique: false | Select the work order this feedback describes. — Master-detail makes feedback a child of its work order because feedback belongs to that completed service. Deleting the work order cascades to its feedback. |
+| `Customer__c` | `Account__c` | Account | Lookup | false |  | External ID: false; unique: false | Select the company account for a commercial customer. Leave blank for households. — Company account for commercial customers. |
 | `Customer__c` | `Alternate_Phone__c` | Alternate Phone | Phone | false |  | External ID: false; unique: false | Enter an alternate phone number for this customer. — Secondary phone number for contacting the customer. |
 | `Customer__c` | `City__c` | City | Text | true | 50 | External ID: false; unique: false | Enter the city for the customer's address. — City associated with the customer's address. |
 | `Customer__c` | `Customer_Email__c` | Customer Email | Email | true |  | External ID: false; unique: false | Enter the customer's contact email address. — Email address used to contact the customer. |
@@ -51,6 +52,7 @@ Generated from the 4 December 2026 metadata retrieval from HomeEaseDev. Salesfor
 | `Service_Request__c` | `Service_City__c` | Service City | Text | false | 255 | External ID: false; unique: false | Enter the city where service is requested. — City associated with the service location. |
 | `Service_Request__c` | `Service_Postal_Code__c` | Service Postal Code | Text | false | 255 | External ID: false; unique: false | Enter the postal or ZIP code where service is requested. — Postal or ZIP code associated with the service location. |
 | `Service_Request__c` | `Service_Street_Address__c` | Service Street Address | Text | false | 255 | External ID: false; unique: false | Enter the street address where service is requested. — Street portion of the requested service location. |
+| `Service_Request__c` | `Site_Contact__c` | Site Contact | Lookup | false |  | External ID: false; unique: false | The contact who will meet the technician. — Person on site for the visit. |
 | `Skill__c` | `Active__c` | Active | Checkbox | false / optional |  | External ID: false; unique: false | Select this option when this skill should be marked active. — Checkbox indicating the active state recorded for this skill. |
 | `Skill__c` | `Skill_Description__c` | Skill Description | LongTextArea | false / optional | 131072 | External ID: false; unique: false | Describe the skill for reference when assigning technicians. — Long-form description of the skill represented by this record. |
 | `Technician_Skill__c` | `Skill__c` | Skill | MasterDetail | true (master-detail) |  | External ID: false; unique: false | Select the skill represented by this technician-skill link. — Master-detail makes this junction record a child of a skill; deleting the skill cascades to its technician-skill links. |

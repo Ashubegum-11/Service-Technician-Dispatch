@@ -147,8 +147,22 @@
         </itemInstances>
         <itemInstances>
             <fieldInstance>
+                <fieldInstanceProperties>
+                    <name>uiBehavior</name>
+                    <value>none</value>
+                </fieldInstanceProperties>
                 <fieldItem>Record.Demo_Source_Request_ID__c</fieldItem>
                 <identifier>RecordDemo_Source_Request_ID__cField</identifier>
+            </fieldInstance>
+        </itemInstances>
+        <itemInstances>
+            <fieldInstance>
+                <fieldInstanceProperties>
+                    <name>uiBehavior</name>
+                    <value>none</value>
+                </fieldInstanceProperties>
+                <fieldItem>Record.Site_Contact__c</fieldItem>
+                <identifier>RecordSite_Contact__cField</identifier>
             </fieldInstance>
         </itemInstances>
         <name>Facet-d3ca3349-3ee0-42a6-8f11-bca0f866049f</name>

@@ -32,7 +32,7 @@ The dispatch path is bulk-oriented, uses a strategy interface chosen from Custom
 
 ## Data model
 
-Ten custom objects and eleven relationships: Customer, Service Request, Technician, Skill, Technician Skill (junction), Job Assignment, Work Order, Parts Used, Service Expense and Customer Feedback. Work Order has roll-up summaries (total parts cost, total and approved service expenses), a work-duration formula and a cross-object customer-name formula. Two External ID fields support upsert loads. See [docs/field-dictionary.md](docs/field-dictionary.md) (74 custom fields).
+Ten custom objects, two standard objects (Account and Contact) and thirteen relationships (5 master-detail, 8 lookups). Customer links to Account for commercial customers and Service Request links to Contact for the person on site. The custom objects are Customer, Service Request, Technician, Skill, Technician Skill (junction), Job Assignment, Work Order, Parts Used, Service Expense and Customer Feedback. Work Order has roll-up summaries (total parts cost, total and approved service expenses), a work-duration formula and a cross-object customer-name formula. Two External ID fields support upsert loads. See [docs/field-dictionary.md](docs/field-dictionary.md) (74 custom fields).
 
 ![Entity relationship diagram](docs/diagrams/er-diagram.png)
 

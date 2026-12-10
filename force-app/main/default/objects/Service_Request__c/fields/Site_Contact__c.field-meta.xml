@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Site_Contact__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <description>Person on site for the visit</description>
+    <inlineHelpText>The contact who will meet the technician</inlineHelpText>
+    <label>Site Contact</label>
+    <referenceTo>Contact</referenceTo>
+    <relationshipLabel>Service Requests</relationshipLabel>
+    <relationshipName>Service_Requests</relationshipName>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Lookup</type>
+</CustomField>
