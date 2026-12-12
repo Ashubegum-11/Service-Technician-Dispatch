@@ -5,7 +5,7 @@ A Salesforce CRM capstone for **HomeEase Services**, a residential and commercia
 - **Learner:** Ashu Begum (23P61A0516)
 - **Source org:** Salesforce Developer Edition `HomeEaseDev` (metadata retrieved with Salesforce CLI)
 - **Deployment target:** second free Developer Edition org `HomeEaseDev2` (deployed with all local tests run)
-- **Full documentation:** [docs/HomeEase_Services_Project_Implementation_Documentation.docx](docs/HomeEase_Services_Project_Implementation_Documentation.docx)
+- **Full documentation:** [Document on Service-Technician-Dispatch](https://docs.google.com/document/d/1Ul78ljpdZNCwzG-XsXRuSMJ996XUH0-UlzX8qsbsQdQ/edit?usp=sharing)
 
 ## Architecture
 
