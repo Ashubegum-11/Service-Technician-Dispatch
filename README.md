@@ -77,7 +77,7 @@ Eight standard reports plus a joined report, two custom report types, a Service 
 
 ## Tests
 
-Deployed to `HomeEaseDev2` with `--test-level RunLocalTests`: **41 of 41 tests passed**. A separate full local run (`707bm00001cmz7q`) passed 100% with **88% org-wide coverage**, and every class is at 84% or higher. Tests cover positive, negative, 200-record bulk and `System.runAs` cases. The source org's earlier run was 39 of 39 with 90% coverage; details are in the documentation (Epic D).
+Deployed to `HomeEaseDev2` with `--test-level RunLocalTests`: **45 of 45 tests passed**. A separate full local run (`707bm00001dr5tx`) passed 100% with **88% org-wide coverage**, and every class is at 84% or higher. Tests cover positive, negative, 200-record bulk and `System.runAs` cases. The source org's earlier run was 39 of 39 with 90% coverage; details are in the documentation (Epic D).
 
 ## Repository layout
 
@@ -96,9 +96,9 @@ The project was retrieved from `HomeEaseDev` with Salesforce CLI, kept in Git, a
 |---|---|
 | Target org | `HomeEaseDev2` (Developer Edition) |
 | Date | 7 December 2026 |
-| Deploy ID | `0Afbm00000rJmdVCAS` |
-| Components | 219 of 219 deployed |
-| Tests (`RunLocalTests`) | 41 of 41 passed |
+| Deploy ID | `0Afbm00000rjcPCCAY` |
+| Components | 223 of 223 deployed |
+| Tests (`RunLocalTests`) | 45 of 45 passed |
 | Org-wide coverage | 88% |
 
 ![Second org deployment](evidence/screenshots/second-org-deployment.png)
