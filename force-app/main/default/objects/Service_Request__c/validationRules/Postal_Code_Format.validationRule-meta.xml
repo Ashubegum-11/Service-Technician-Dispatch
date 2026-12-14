@@ -6,7 +6,7 @@
     <errorConditionFormula>AND(
         NOT($Permission.Bypass_Validation),
         NOT(ISBLANK(Service_Postal_Code__c)),
-        NOT(REGEX(Service_Postal_Code__c, "^[A-Za-z0-9][A-Za-z0-9 -]{2,9}$"))
+        NOT(REGEX(Service_Postal_Code__c, &quot;^[A-Za-z0-9][A-Za-z0-9 -]{2,9}$&quot;))
     )</errorConditionFormula>
     <errorDisplayField>Service_Postal_Code__c</errorDisplayField>
     <errorMessage>Enter a valid postal code using letters, numbers, spaces, or a hyphen.</errorMessage>

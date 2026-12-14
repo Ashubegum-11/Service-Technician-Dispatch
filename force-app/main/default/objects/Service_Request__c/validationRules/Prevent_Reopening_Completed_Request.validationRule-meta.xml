@@ -6,8 +6,8 @@
     <errorConditionFormula>AND(
         NOT($Permission.Bypass_Validation),
         ISCHANGED(Request_Status__c),
-        ISPICKVAL(PRIORVALUE(Request_Status__c), "Completed"),
-        NOT(ISPICKVAL(Request_Status__c, "Completed"))
+        ISPICKVAL(PRIORVALUE(Request_Status__c), &quot;Completed&quot;),
+        NOT(ISPICKVAL(Request_Status__c, &quot;Completed&quot;))
     )</errorConditionFormula>
     <errorDisplayField>Request_Status__c</errorDisplayField>
     <errorMessage>A completed Service Request cannot be reopened.</errorMessage>
